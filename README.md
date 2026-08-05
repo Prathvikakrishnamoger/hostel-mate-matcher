@@ -2,6 +2,7 @@
 
 A tool that matches students to compatible roommates based on lifestyle
 preferences — instead of random hostel allotment.
+### 🔗 Live demo: [hostel-mate-matcher.streamlit.app](<https://hostel-mate-matcher.streamlit.app/>) 
 
 ## Problem
 Hostel/PG room allotment in most colleges is random or first-come-first-served.
